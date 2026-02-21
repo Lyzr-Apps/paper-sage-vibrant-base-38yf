@@ -1,0 +1,33 @@
+{
+  "agent_name": "Research Q&A Agent",
+  "agent_id": "699959b433bee1a8dbeac26d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "answer": {
+      "type": "string",
+      "description": "The comprehensive answer to the user question"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "paper_title": {
+          "type": "string"
+        },
+        "page_reference": {
+          "type": "string"
+        },
+        "relevant_quote": {
+          "type": "string"
+        }
+      }
+    },
+    "follow_up_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

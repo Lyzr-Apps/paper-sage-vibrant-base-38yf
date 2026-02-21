@@ -1,0 +1,76 @@
+{
+  "agent_name": "Comparative Analysis Agent",
+  "agent_id": "699959b4a4f57aa46126cb14",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "themes": {
+      "type": "array",
+      "items": {
+        "theme_name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "papers_addressing": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "consensus_points": {
+      "type": "array",
+      "items": {
+        "point": {
+          "type": "string"
+        },
+        "supporting_papers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence": {
+          "type": "string"
+        }
+      }
+    },
+    "contradictions": {
+      "type": "array",
+      "items": {
+        "topic": {
+          "type": "string"
+        },
+        "positions": {
+          "type": "array",
+          "items": {
+            "paper": {
+              "type": "string"
+            },
+            "position": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "research_gaps": {
+      "type": "array",
+      "items": {
+        "gap": {
+          "type": "string"
+        },
+        "significance": {
+          "type": "string"
+        },
+        "potential_research_direction": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

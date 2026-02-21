@@ -1,0 +1,34 @@
+{
+  "agent_name": "Research Q&A Agent",
+  "agent_id": "699959b433bee1a8dbeac26d",
+  "description": "Answers user questions by performing semantic search across all uploaded papers in the knowledge base, providing precise answers with source citations and page references",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "sources": [
+      {
+        "paper_title": "string",
+        "page_reference": "string",
+        "relevant_quote": "string"
+      }
+    ],
+    "follow_up_questions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "answer": "The comprehensive answer to the user question",
+    "sources": [
+      {
+        "paper_title": "sample string",
+        "page_reference": "sample string",
+        "relevant_quote": "sample string"
+      }
+    ],
+    "follow_up_questions": [
+      "sample string"
+    ]
+  }
+}

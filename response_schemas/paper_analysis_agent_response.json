@@ -1,0 +1,56 @@
+{
+  "agent_name": "Paper Analysis Agent",
+  "agent_id": "699959b4a4f57aa46126cb12",
+  "description": "Processes uploaded research papers to generate section-by-section technical summaries, extract key findings/contributions/limitations, and identify all citations and references within the document",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "paper_title": "string",
+    "sections": [
+      {
+        "title": "string",
+        "summary": "string"
+      }
+    ],
+    "key_points": [
+      {
+        "point": "string",
+        "category": "string",
+        "importance": "string"
+      }
+    ],
+    "citations": [
+      {
+        "authors": "string",
+        "title": "string",
+        "year": "string",
+        "source": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "paper_title": "Title of the analyzed paper",
+    "sections": [
+      {
+        "title": "sample string",
+        "summary": "sample string"
+      }
+    ],
+    "key_points": [
+      {
+        "point": "sample string",
+        "category": "One of: finding, contribution, limitation",
+        "importance": "One of: high, medium, low"
+      }
+    ],
+    "citations": [
+      {
+        "authors": "sample string",
+        "title": "sample string",
+        "year": "sample string",
+        "source": "sample string"
+      }
+    ]
+  }
+}

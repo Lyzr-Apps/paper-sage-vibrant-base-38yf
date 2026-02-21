@@ -1,0 +1,84 @@
+{
+  "agent_name": "Comparative Analysis Agent",
+  "agent_id": "699959b4a4f57aa46126cb14",
+  "description": "Compares key findings, methodologies, and conclusions across multiple selected papers, identifying consensus points, contradictions, research gaps, and thematic patterns",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "themes": [
+      {
+        "theme_name": "string",
+        "description": "string",
+        "papers_addressing": [
+          "string"
+        ]
+      }
+    ],
+    "consensus_points": [
+      {
+        "point": "string",
+        "supporting_papers": [
+          "string"
+        ],
+        "evidence": "string"
+      }
+    ],
+    "contradictions": [
+      {
+        "topic": "string",
+        "positions": [
+          {
+            "paper": "string",
+            "position": "string"
+          }
+        ]
+      }
+    ],
+    "research_gaps": [
+      {
+        "gap": "string",
+        "significance": "string",
+        "potential_research_direction": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "themes": [
+      {
+        "theme_name": "sample string",
+        "description": "sample string",
+        "papers_addressing": [
+          "sample string"
+        ]
+      }
+    ],
+    "consensus_points": [
+      {
+        "point": "sample string",
+        "supporting_papers": [
+          "sample string"
+        ],
+        "evidence": "sample string"
+      }
+    ],
+    "contradictions": [
+      {
+        "topic": "sample string",
+        "positions": [
+          {
+            "paper": "sample string",
+            "position": "sample string"
+          }
+        ]
+      }
+    ],
+    "research_gaps": [
+      {
+        "gap": "sample string",
+        "significance": "sample string",
+        "potential_research_direction": "sample string"
+      }
+    ]
+  }
+}

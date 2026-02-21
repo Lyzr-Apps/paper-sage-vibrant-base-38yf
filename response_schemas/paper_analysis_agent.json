@@ -1,0 +1,57 @@
+{
+  "agent_name": "Paper Analysis Agent",
+  "agent_id": "699959b4a4f57aa46126cb12",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "paper_title": {
+      "type": "string",
+      "description": "Title of the analyzed paper"
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "title": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        }
+      }
+    },
+    "key_points": {
+      "type": "array",
+      "items": {
+        "point": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string",
+          "description": "One of: finding, contribution, limitation"
+        },
+        "importance": {
+          "type": "string",
+          "description": "One of: high, medium, low"
+        }
+      }
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "authors": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "year": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

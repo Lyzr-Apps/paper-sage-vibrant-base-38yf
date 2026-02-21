@@ -1,0 +1,20 @@
+{
+  "agents": {
+    "paper_analysis": {
+      "agent_id": "699959b4a4f57aa46126cb12",
+      "name": "Paper Analysis Agent"
+    },
+    "research_qa": {
+      "agent_id": "699959b433bee1a8dbeac26d",
+      "name": "Research Q&A Agent"
+    },
+    "comparative_analysis": {
+      "agent_id": "699959b4a4f57aa46126cb14",
+      "name": "Comparative Analysis Agent"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699959893dc9e9e52826bfd4",
+    "name": "ScholarMind Research Papers"
+  }
+}
